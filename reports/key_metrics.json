@@ -1,0 +1,291 @@
+{
+  "tracking_gap": {
+    "platform": "android",
+    "start": "2025-08-11",
+    "end": "2025-08-31",
+    "days": 21,
+    "est_missing_kyc_started": 1571,
+    "android_aug_logged_pct": 24.4,
+    "android_aug_true_pct": 67.0,
+    "android_jul_logged_pct": 71.0
+  },
+  "funnel": {
+    "app_install": {
+      "users": 60000,
+      "step_pct": null,
+      "overall_pct": 100.0
+    },
+    "signup_complete": {
+      "users": 50550,
+      "step_pct": 84.3,
+      "overall_pct": 84.3
+    },
+    "kyc_started": {
+      "users": 36211,
+      "step_pct": 71.6,
+      "overall_pct": 60.4
+    },
+    "kyc_approved": {
+      "users": 18030,
+      "step_pct": 49.8,
+      "overall_pct": 30.1
+    },
+    "bank_linked": {
+      "users": 14738,
+      "step_pct": 81.7,
+      "overall_pct": 24.6
+    },
+    "first_deposit": {
+      "users": 7681,
+      "step_pct": 52.1,
+      "overall_pct": 12.8
+    },
+    "first_trade": {
+      "users": 6867,
+      "step_pct": 89.4,
+      "overall_pct": 11.4
+    }
+  },
+  "kyc": {
+    "approval_rate_pct": 49.8,
+    "approved_of_decided_by_tier": {
+      "Tier 1": 93.5,
+      "Tier 2": 89.3,
+      "Tier 3": 77.0
+    },
+    "pan_to_address_by_tier": {
+      "Tier 1": 69.0,
+      "Tier 2": 61.5,
+      "Tier 3": 47.2
+    },
+    "lost_at_address_pct_of_starters": 33.7,
+    "lost_at_address_users": 12218,
+    "address_mismatch_share_by_tier": {
+      "Tier 1": 33.0,
+      "Tier 2": 37.0,
+      "Tier 3": 45.7
+    }
+  },
+  "cohorts": {
+    "pct_funded_jan_nov_avg": 15.9,
+    "retention_m1": 71.6,
+    "retention_m3": 40.3,
+    "retention_m6": 25.3
+  },
+  "channels": {
+    "referral": {
+      "spend_inr": 738404.0,
+      "signups": 5204.0,
+      "funded": 1371.0,
+      "cost_per_signup_inr": 142.0,
+      "funding_rate_pct": 26.3,
+      "cac_inr": 539.0,
+      "avg_first_deposit_usd": 907.0,
+      "roas": 2.08,
+      "ltv_6m_inr": 1210.0,
+      "cac_h1_inr": 510.0,
+      "ltv_to_cac": 2.37
+    },
+    "partner_broker": {
+      "spend_inr": 1922730.0,
+      "signups": 3801.0,
+      "funded": 1028.0,
+      "cost_per_signup_inr": 506.0,
+      "funding_rate_pct": 27.0,
+      "cac_inr": 1870.0,
+      "avg_first_deposit_usd": 2355.0,
+      "roas": 1.44,
+      "ltv_6m_inr": 2826.0,
+      "cac_h1_inr": 1756.0,
+      "ltv_to_cac": 1.61
+    },
+    "google_ads": {
+      "spend_inr": 2835768.0,
+      "signups": 7561.0,
+      "funded": 1264.0,
+      "cost_per_signup_inr": 375.0,
+      "funding_rate_pct": 16.7,
+      "cac_inr": 2243.0,
+      "avg_first_deposit_usd": 698.0,
+      "roas": 0.36,
+      "ltv_6m_inr": 822.0,
+      "cac_h1_inr": 2156.0,
+      "ltv_to_cac": 0.38
+    },
+    "meta_ads": {
+      "spend_inr": 2287298.0,
+      "signups": 7478.0,
+      "funded": 1049.0,
+      "cost_per_signup_inr": 306.0,
+      "funding_rate_pct": 14.0,
+      "cac_inr": 2180.0,
+      "avg_first_deposit_usd": 551.0,
+      "roas": 0.29,
+      "ltv_6m_inr": 623.0,
+      "cac_h1_inr": 2181.0,
+      "ltv_to_cac": 0.29
+    },
+    "youtube_influencer": {
+      "spend_inr": 2162835.0,
+      "signups": 13314.0,
+      "funded": 757.0,
+      "cost_per_signup_inr": 162.0,
+      "funding_rate_pct": 5.7,
+      "cac_inr": 2857.0,
+      "avg_first_deposit_usd": 192.0,
+      "roas": 0.07,
+      "ltv_6m_inr": 212.0,
+      "cac_h1_inr": 2747.0,
+      "ltv_to_cac": 0.08
+    },
+    "app_store_organic": {
+      "spend_inr": null,
+      "signups": 7218.0,
+      "funded": 1116.0,
+      "cost_per_signup_inr": null,
+      "funding_rate_pct": 15.5,
+      "cac_inr": null,
+      "avg_first_deposit_usd": 570.0,
+      "roas": null,
+      "ltv_6m_inr": 668.0,
+      "cac_h1_inr": null,
+      "ltv_to_cac": null
+    },
+    "organic_search": {
+      "spend_inr": null,
+      "signups": 5974.0,
+      "funded": 1096.0,
+      "cost_per_signup_inr": null,
+      "funding_rate_pct": 18.3,
+      "cac_inr": null,
+      "avg_first_deposit_usd": 765.0,
+      "roas": null,
+      "ltv_6m_inr": 956.0,
+      "cac_h1_inr": null,
+      "ltv_to_cac": null
+    }
+  },
+  "influencer_spend_share": {
+    "jan": 11.8,
+    "dec": 32.8
+  },
+  "attribution": {
+    "google_ads": {
+      "funded_last_touch": 1264,
+      "funded_first_touch": 770,
+      "funded_diff_pct": -39.1,
+      "cac_last_touch_inr": 2243.0,
+      "cac_first_touch_inr": 3683.0
+    },
+    "meta_ads": {
+      "funded_last_touch": 1049,
+      "funded_first_touch": 1403,
+      "funded_diff_pct": 33.7,
+      "cac_last_touch_inr": 2180.0,
+      "cac_first_touch_inr": 1630.0
+    },
+    "youtube_influencer": {
+      "funded_last_touch": 757,
+      "funded_first_touch": 1474,
+      "funded_diff_pct": 94.7,
+      "cac_last_touch_inr": 2857.0,
+      "cac_first_touch_inr": 1467.0
+    },
+    "referral": {
+      "funded_last_touch": 1371,
+      "funded_first_touch": 1223,
+      "funded_diff_pct": -10.8,
+      "cac_last_touch_inr": 539.0,
+      "cac_first_touch_inr": 604.0
+    },
+    "organic_search": {
+      "funded_last_touch": 1096,
+      "funded_first_touch": 1055,
+      "funded_diff_pct": -3.7,
+      "cac_last_touch_inr": NaN,
+      "cac_first_touch_inr": NaN
+    },
+    "partner_broker": {
+      "funded_last_touch": 1028,
+      "funded_first_touch": 1044,
+      "funded_diff_pct": 1.6,
+      "cac_last_touch_inr": 1870.0,
+      "cac_first_touch_inr": 1842.0
+    },
+    "app_store_organic": {
+      "funded_last_touch": 1116,
+      "funded_first_touch": 712,
+      "funded_diff_pct": -36.2,
+      "cac_last_touch_inr": NaN,
+      "cac_first_touch_inr": NaN
+    }
+  },
+  "segments": {
+    "Champions": {
+      "users": 1447,
+      "pct_users": 18.8,
+      "pct_of_deposits": 37.6,
+      "avg_deposits_usd": 2404.0,
+      "avg_recency_days": 18.0
+    },
+    "High-value at risk": {
+      "users": 1695,
+      "pct_users": 22.1,
+      "pct_of_deposits": 35.1,
+      "avg_deposits_usd": 1917.0,
+      "avg_recency_days": 169.0
+    },
+    "New investors": {
+      "users": 1514,
+      "pct_users": 19.7,
+      "pct_of_deposits": 14.5,
+      "avg_deposits_usd": 888.0,
+      "avg_recency_days": 20.0
+    },
+    "Active regulars": {
+      "users": 862,
+      "pct_users": 11.2,
+      "pct_of_deposits": 4.9,
+      "avg_deposits_usd": 524.0,
+      "avg_recency_days": 26.0
+    },
+    "Occasional": {
+      "users": 1011,
+      "pct_users": 13.2,
+      "pct_of_deposits": 3.7,
+      "avg_deposits_usd": 339.0,
+      "avg_recency_days": 107.0
+    },
+    "Dormant": {
+      "users": 1152,
+      "pct_users": 15.0,
+      "pct_of_deposits": 4.1,
+      "avg_deposits_usd": 329.0,
+      "avg_recency_days": 247.0
+    }
+  },
+  "fx": {
+    "corr_adjusted": -0.409,
+    "corr_unadjusted": -0.137,
+    "volume_when_rupee_much_weaker": 0.612,
+    "volume_days_1_7": 1.989,
+    "spike_windows": [
+      "20 Feb-26 Feb",
+      "14 Sep-18 Sep"
+    ]
+  },
+  "sip": {
+    "n_sip": 948,
+    "n_no_sip": 4604,
+    "m3_sip_pct": 78.0,
+    "m3_no_sip_pct": 32.6,
+    "lift_pp": 45.4,
+    "ci_low_pp": 42.4,
+    "ci_high_pp": 48.4,
+    "z": 25.9,
+    "p_value": 1.9337199442747944e-148,
+    "manual_m3_sip_pct": 66.2,
+    "manual_m3_no_sip_pct": 32.3,
+    "manual_lift_pp": 34.0
+  }
+}
